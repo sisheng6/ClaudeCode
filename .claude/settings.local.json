@@ -25,7 +25,13 @@
       "WebFetch(domain:o9ixctz0o7.feishu.cn)",
       "WebFetch(domain:mar-2007.app-staging.meshy.ai)",
       "Bash(gh pr *)",
-      "WebFetch(domain:mar-1985.app-staging.meshy.ai)"
+      "WebFetch(domain:mar-1985.app-staging.meshy.ai)",
+      "Bash(echo \"git test\")",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(rm test.txt)",
+      "Bash(git remote *)",
+      "Bash(git push *)"
     ]
   }
 }
