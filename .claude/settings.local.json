@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.youtube.com)",
+      "WebFetch(domain:fal.ai)",
+      "WebFetch(domain:genmedia.sh)",
+      "Bash(curl https://genmedia.sh/install -fsS)",
+      "Bash(bash)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(GENMEDIA_VERSION=v0.6.2 curl https://genmedia.sh/install -fsS)",
+      "Bash(curl -s https://api.github.com/repos/fal-ai-community/genmedia-cli/releases/latest)",
+      "Bash(python3 -c \"import sys,json; r=json.load\\(sys.stdin\\); print\\(r.get\\('tag_name',''\\)\\); [print\\(a['name'], a['browser_download_url']\\) for a in r.get\\('assets',[]\\)]\")",
+      "Bash(curl -fsSL \"https://github.com/fal-ai-community/genmedia-cli/releases/download/v0.6.2/genmedia-darwin-arm64\" -o /usr/local/bin/genmedia)",
+      "Bash(chmod +x /usr/local/bin/genmedia)",
+      "Bash(genmedia --version)",
+      "Bash(curl -fsSL \"https://github.com/fal-ai-community/genmedia-cli/releases/download/v0.6.2/genmedia-darwin-arm64\" -o ~/genmedia)",
+      "Bash(chmod +x ~/genmedia)",
+      "Bash(~/genmedia --version)",
+      "Bash(sudo mv ~/genmedia /usr/local/bin/genmedia)",
+      "Bash(mv ~/genmedia ~/.local/bin/genmedia)",
+      "mcp__claude_ai_Linear__get_issue",
+      "mcp__claude_ai_Slack__slack_read_channel",
+      "mcp__claude_ai_Slack__slack_read_thread",
+      "WebFetch(domain:o9ixctz0o7.feishu.cn)",
+      "WebFetch(domain:mar-2007.app-staging.meshy.ai)",
+      "Bash(gh pr *)",
+      "WebFetch(domain:mar-1985.app-staging.meshy.ai)"
+    ]
+  }
+}
